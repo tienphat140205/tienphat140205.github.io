@@ -1,0 +1,75 @@
+- title: General Information
+  type: map
+  contents:
+    - name: Full Name
+      value: Tien-Phat Nguyen
+    - name: Location
+      value: Hanoi, Vietnam
+    - name: Email
+      value: tien.phat140205@gmail.com
+    - name: Languages
+      value: Vietnamese (native), English (IELTS 6.5)
+
+- title: Education
+  type: time_table
+  contents:
+    - title: B.Sc. in Data Science and AI
+      institution: Hanoi University of Science and Technology
+      year: Sep 2023 – Present
+      description:
+        - "GPA: 3.86"
+    - title: Mathematics Honors Class
+      institution: High School for Gifted Students, Hanoi National University of Education
+      year: Aug 2020 – Aug 2023
+
+- title: Research Experience
+  type: time_table
+  contents:
+    - title: Research Resident
+      institution: Qualcomm AI Research · Hanoi, Vietnam
+      year: Sep 2026 – Present
+      description:
+        - "Research topic: Self-Evolving Agents"
+        - "Mentors: Dr. Dat Quoc Nguyen and Ngoc Quan Pham"
+    - title: Research Student
+      institution: The International Research Center for Artificial Intelligence (BK.AI) · Hanoi, Vietnam
+      year: Aug 2024 – Present
+      description:
+        - "Research topics: Low-resource NLP, machine learning, and deep learning theory"
+        - "Supervisors: Dr. Ngo Van Linh and Dr. Trung Le"
+    - title: Independent Research Collaborator
+      institution: Optimal Transport Research · Remote
+      year: Oct 2025 – Present
+      description:
+        - "Research topics: Optimal transport and sliced optimal transport"
+        - "Collaborator: Asst. Prof. Khai Nguyen"
+
+- title: Publications
+  type: list
+  contents:
+    - "BSO: Safety Alignment Is Density Ratio Matching · NeurIPS 2026"
+    - "Selective Off-Policy Reference Tuning with Plan Guidance · NeurIPS 2026"
+    - "TokenRatio: Principled Token-Level Preference Optimization via Ratio Matching · ICML 2026"
+    - "GloCTM: Cross-Lingual Topic Modeling via a Global Context Space · AAAI 2026"
+    - "LLM-XTM: Enhancing Cross-Lingual Topic Models with Large Language Models · ACL 2026"
+    - "Don't Generate, Just Score: Enhancing Topic Coherence with Masked Semantic Alignment · Findings of EMNLP 2026"
+    - "A Framework for Cross-Lingual Topic Modeling using Global Context Spaces and Unified Decoding with Semantic Knowledge Distillation · Neurocomputing, 2026"
+    - "XTRA: Cross-Lingual Topic Modeling with Topic and Representation Alignments · Findings of EMNLP 2025"
+    - "Spectral Flattening Is All Muon Needs: How Orthogonalization Controls Learning Rate and Convergence · Under review"
+
+- title: Awards
+  type: time_table
+  contents:
+    - year: 2023
+      items:
+        - "Hanoi National University of Education Olympiad of Mathematics · Third Prize"
+    - year: 2022
+      items:
+        - "Hanoi National University of Education Olympiad of Mathematics · Third Prize"
+
+- title: References
+  type: list
+  contents:
+    - "Dr. Ngo Van Linh · Hanoi University of Science and Technology"
+    - "Dr. Trung Le · Monash University"
+    - "Asst. Prof. Khai Nguyen · Texas A&M University"
