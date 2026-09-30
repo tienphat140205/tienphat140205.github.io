@@ -2,7 +2,7 @@
 layout: page
 permalink: /news/
 title: News
-nav: true
+nav: false
 nav_order: 1
 ---
 
