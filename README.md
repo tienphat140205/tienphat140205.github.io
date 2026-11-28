@@ -1,6 +1,6 @@
 # Tien-Phat Nguyen — personal site
 
-This is a Jekyll site using the al-folio academic website framework and the same al-folio code line as [khainb.com](https://github.com/khainb/khainb.github.io).
+Personal academic website at <https://tienphat140205.github.io>, built with Jekyll and the [al-folio](https://github.com/alshedivat/al-folio) framework (deployed automatically via GitHub Actions to GitHub Pages).
 
 ## Local preview
 

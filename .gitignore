@@ -7,5 +7,6 @@ dist/
 vendor/
 Gemfile.lock
 .DS_Store
+.openai/
 my_cv.tex
 tienphatsinhnhathsv2.jpg
