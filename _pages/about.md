@@ -4,6 +4,7 @@ title: About
 permalink: /
 hero_badge: Research Resident · Qualcomm AI Research
 subtitle: Undergraduate Researcher in Data Science & AI · Hanoi University of Science and Technology
+cv_pdf: CV.pdf
 
 profile:
   align: right

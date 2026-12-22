@@ -31,10 +31,22 @@ layout: default
         </div>
 
         <div class="bio-actions">
-          <a href="{{ '/cv/' | relative_url }}" class="bio-btn bio-btn-primary">
-            <i class="fa-solid fa-file-lines"></i>
-            <span>Curriculum Vitae</span>
-          </a>
+          {% if page.cv_pdf %}
+            <a
+              href="{% if page.cv_pdf contains '://' %}{{ page.cv_pdf }}{% else %}{{ page.cv_pdf | prepend: 'assets/pdf/' | relative_url }}{% endif %}"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="bio-btn bio-btn-primary"
+            >
+              <i class="fa-solid fa-file-pdf"></i>
+              <span>CV (PDF)</span>
+            </a>
+          {% else %}
+            <a href="{{ '/cv/' | relative_url }}" class="bio-btn bio-btn-primary">
+              <i class="fa-solid fa-file-lines"></i>
+              <span>Curriculum Vitae</span>
+            </a>
+          {% endif %}
           <a href="{{ '/publications/' | relative_url }}" class="bio-btn bio-btn-secondary">
             <i class="fa-solid fa-book-open"></i>
             <span>Publications</span>
