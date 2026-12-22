@@ -1,0 +1,724 @@
+/*******************************************************************************
+ * Custom Academic Bio / Homepage Styling (Light & Dark Mode Native)
+ ******************************************************************************/
+
+:root {
+  --bio-surface: #fafafa;
+  --bio-surface-elevated: #ffffff;
+  --bio-border: rgba(0, 0, 0, 0.08);
+  --bio-border-hover: rgba(80, 0, 0, 0.28);
+  --bio-accent-soft: rgba(80, 0, 0, 0.06);
+  --bio-accent-softer: rgba(80, 0, 0, 0.03);
+  --bio-accent-border: rgba(80, 0, 0, 0.16);
+  --bio-shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.04);
+  --bio-shadow-md: 0 10px 30px rgba(0, 0, 0, 0.07);
+  --bio-shadow-portrait: 0 16px 38px rgba(80, 0, 0, 0.12);
+  --bio-hero-glow: radial-gradient(
+    circle at 82% 18%,
+    rgba(80, 0, 0, 0.07) 0%,
+    rgba(80, 0, 0, 0.02) 40%,
+    transparent 70%
+  );
+  --bio-dot-color: #16a34a;
+}
+
+html[data-theme="dark"] {
+  --bio-surface: #222428;
+  --bio-surface-elevated: #26292e;
+  --bio-border: rgba(255, 255, 255, 0.08);
+  --bio-border-hover: rgba(38, 152, 186, 0.45);
+  --bio-accent-soft: rgba(38, 152, 186, 0.14);
+  --bio-accent-softer: rgba(38, 152, 186, 0.07);
+  --bio-accent-border: rgba(38, 152, 186, 0.28);
+  --bio-shadow-sm: 0 2px 12px rgba(0, 0, 0, 0.24);
+  --bio-shadow-md: 0 12px 32px rgba(0, 0, 0, 0.34);
+  --bio-shadow-portrait: 0 18px 40px rgba(0, 0, 0, 0.45);
+  --bio-hero-glow: radial-gradient(
+    circle at 82% 18%,
+    rgba(38, 152, 186, 0.14) 0%,
+    rgba(38, 152, 186, 0.04) 42%,
+    transparent 72%
+  );
+  --bio-dot-color: #22c55e;
+}
+
+@keyframes bio-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes bio-pulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.45);
+  }
+  50% {
+    box-shadow: 0 0 0 6px rgba(34, 197, 94, 0);
+  }
+}
+
+.bio-page {
+  animation: bio-fade-up 0.45s ease-out both;
+}
+
+/* ---------------- Hero Section ---------------- */
+
+.bio-hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 235px;
+  gap: 2.25rem;
+  align-items: start;
+  padding: 2rem 2.1rem;
+  margin-bottom: 1.5rem;
+  border-radius: 18px;
+  background-color: var(--bio-surface);
+  background-image: var(--bio-hero-glow);
+  border: 1px solid var(--bio-border);
+  box-shadow: var(--bio-shadow-sm);
+}
+
+.bio-hero-content {
+  min-width: 0;
+}
+
+.bio-status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.3rem 0.8rem;
+  margin-bottom: 0.9rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  color: var(--global-theme-color);
+  background-color: var(--bio-accent-soft);
+  border: 1px solid var(--bio-accent-border);
+
+  span {
+    color: inherit;
+  }
+}
+
+.bio-status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--bio-dot-color);
+  flex-shrink: 0;
+  animation: bio-pulse 2.4s ease-in-out infinite;
+}
+
+.bio-name {
+  font-family: "Roboto Slab", Georgia, serif;
+  font-size: 2.35rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+  margin: 0 0 0.45rem 0;
+  color: var(--global-text-color);
+}
+
+.bio-subtitle {
+  font-size: 0.98rem;
+  font-weight: 400;
+  color: var(--global-text-color-light);
+  margin: 0 0 1.2rem 0;
+  line-height: 1.45;
+}
+
+.bio-narrative {
+  font-size: 0.98rem;
+  line-height: 1.72;
+  color: var(--global-text-color);
+
+  p {
+    margin-bottom: 0.85rem;
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+
+  a {
+    font-weight: 500;
+    text-decoration: none;
+    border-bottom: 1px solid var(--bio-accent-border);
+    transition: border-color 0.2s ease, color 0.2s ease;
+
+    &:hover {
+      border-bottom-color: var(--global-theme-color);
+      text-decoration: none;
+    }
+  }
+}
+
+.bio-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1.35rem;
+}
+
+.bio-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.48rem 0.95rem;
+  border-radius: 999px;
+  font-size: 0.86rem;
+  font-weight: 500;
+  line-height: 1.2;
+  text-decoration: none !important;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease, border-color 0.18s ease;
+
+  span,
+  i {
+    color: inherit;
+  }
+
+  i {
+    font-size: 0.85rem;
+  }
+
+  &:hover {
+    transform: translateY(-1px);
+  }
+}
+
+.bio-btn-primary {
+  background-color: var(--global-theme-color);
+  color: #ffffff !important;
+  border: 1px solid var(--global-theme-color);
+  box-shadow: 0 4px 12px rgba(80, 0, 0, 0.16);
+
+  &:hover {
+    color: #ffffff !important;
+    filter: brightness(1.08);
+    box-shadow: 0 6px 16px rgba(80, 0, 0, 0.24);
+  }
+}
+
+html[data-theme="dark"] .bio-btn-primary {
+  box-shadow: 0 4px 14px rgba(38, 152, 186, 0.24);
+
+  &:hover {
+    box-shadow: 0 6px 18px rgba(38, 152, 186, 0.34);
+  }
+}
+
+.bio-btn-secondary {
+  background-color: var(--bio-surface-elevated);
+  color: var(--global-text-color) !important;
+  border: 1px solid var(--bio-border);
+
+  &:hover {
+    color: var(--global-theme-color) !important;
+    border-color: var(--bio-border-hover);
+    background-color: var(--bio-accent-softer);
+  }
+}
+
+/* ---------------- Portrait Card ---------------- */
+
+.bio-portrait-card {
+  background-color: var(--bio-surface-elevated);
+  border: 1px solid var(--bio-border);
+  border-radius: 16px;
+  padding: 0.65rem;
+  box-shadow: var(--bio-shadow-portrait);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+  }
+
+  figure {
+    margin: 0;
+  }
+
+  img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    border-radius: 11px;
+    display: block;
+  }
+}
+
+.bio-portrait-meta {
+  list-style: none;
+  margin: 0.75rem 0 0.15rem 0;
+  padding: 0.6rem 0.35rem 0 0.35rem;
+  border-top: 1px solid var(--bio-border);
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+
+  li {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.79rem;
+    line-height: 1.35;
+    color: var(--global-text-color-light);
+
+    span {
+      color: var(--global-text-color-light);
+    }
+
+    i {
+      width: 14px;
+      text-align: center;
+      color: var(--global-theme-color);
+      font-size: 0.78rem;
+      flex-shrink: 0;
+    }
+  }
+}
+
+/* ---------------- At-a-Glance Metrics ---------------- */
+
+.bio-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.85rem;
+  margin-bottom: 2.25rem;
+}
+
+.bio-metric-card {
+  padding: 0.95rem 1.05rem;
+  border-radius: 14px;
+  background-color: var(--bio-surface-elevated);
+  border: 1px solid var(--bio-border);
+  box-shadow: var(--bio-shadow-sm);
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+    border-color: var(--bio-border-hover);
+    box-shadow: var(--bio-shadow-md);
+  }
+}
+
+.bio-metric-value {
+  font-family: "Roboto Slab", Georgia, serif;
+  font-size: 1.38rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--global-theme-color);
+  margin-bottom: 0.2rem;
+}
+
+.bio-metric-label {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--global-text-color);
+  line-height: 1.25;
+}
+
+.bio-metric-sub {
+  font-size: 0.74rem;
+  color: var(--global-text-color-light);
+  margin-top: 0.2rem;
+  line-height: 1.3;
+}
+
+/* ---------------- Section Headers ---------------- */
+
+.bio-section {
+  margin-bottom: 2.35rem;
+}
+
+.bio-section-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 0.55rem;
+  margin-bottom: 1.15rem;
+  border-bottom: 1px solid var(--global-divider-color);
+
+  h2 {
+    font-family: "Roboto Slab", Georgia, serif;
+    font-size: 1.32rem;
+    font-weight: 600;
+    margin: 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    color: var(--global-text-color);
+
+    a {
+      color: inherit;
+      text-decoration: none;
+
+      &:hover {
+        color: var(--global-theme-color);
+      }
+    }
+
+    i {
+      font-size: 1.02rem;
+      color: var(--global-theme-color);
+    }
+  }
+}
+
+.bio-section-link {
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--global-theme-color);
+  text-decoration: none !important;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  white-space: nowrap;
+
+  span,
+  i {
+    color: inherit;
+  }
+
+  i {
+    font-size: 0.74rem;
+    transition: transform 0.18s ease;
+  }
+
+  &:hover i {
+    transform: translateX(3px);
+  }
+}
+
+/* ---------------- Research Pillar Cards ---------------- */
+
+.bio-research-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.bio-research-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 1.25rem 1.25rem 1.15rem 1.25rem;
+  border-radius: 14px;
+  background-color: var(--bio-surface-elevated);
+  border: 1px solid var(--bio-border);
+  box-shadow: var(--bio-shadow-sm);
+  overflow: hidden;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: var(--global-theme-color);
+    opacity: 0.25;
+    transition: opacity 0.2s ease;
+  }
+
+  &:hover {
+    transform: translateY(-3px);
+    border-color: var(--bio-border-hover);
+    box-shadow: var(--bio-shadow-md);
+
+    &::before {
+      opacity: 1;
+    }
+  }
+}
+
+.bio-research-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--bio-accent-soft);
+  color: var(--global-theme-color);
+  font-size: 1rem;
+  margin-bottom: 0.85rem;
+}
+
+.bio-research-title {
+  font-family: "Roboto Slab", Georgia, serif;
+  font-size: 1.02rem;
+  font-weight: 600;
+  line-height: 1.3;
+  margin: 0 0 0.5rem 0;
+  color: var(--global-text-color);
+}
+
+.bio-research-desc {
+  font-size: 0.87rem;
+  line-height: 1.58;
+  color: var(--global-text-color-light);
+  margin: 0 0 0.95rem 0;
+  flex-grow: 1;
+}
+
+.bio-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.38rem;
+}
+
+.bio-tag {
+  font-size: 0.72rem;
+  font-weight: 500;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  color: var(--global-theme-color);
+  background-color: var(--bio-accent-soft);
+  border: 1px solid var(--bio-accent-border);
+}
+
+/* ---------------- Affiliations Grid ---------------- */
+
+.bio-affiliations-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.bio-affiliation-card {
+  display: flex;
+  flex-direction: column;
+  padding: 1.1rem 1.2rem;
+  border-radius: 14px;
+  background-color: var(--bio-surface);
+  border: 1px solid var(--bio-border);
+  transition: border-color 0.2s ease, transform 0.2s ease;
+
+  &:hover {
+    border-color: var(--bio-border-hover);
+    transform: translateY(-2px);
+  }
+}
+
+.bio-affil-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.4rem;
+}
+
+.bio-affil-period {
+  font-size: 0.72rem;
+  font-weight: 500;
+  padding: 0.16rem 0.52rem;
+  border-radius: 999px;
+  background-color: var(--bio-accent-soft);
+  color: var(--global-theme-color);
+  white-space: nowrap;
+}
+
+.bio-affil-org {
+  font-family: "Roboto Slab", Georgia, serif;
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--global-text-color);
+  margin: 0 0 0.15rem 0;
+
+  a {
+    color: inherit;
+    text-decoration: none;
+
+    &:hover {
+      color: var(--global-theme-color);
+    }
+  }
+}
+
+.bio-affil-role {
+  font-size: 0.83rem;
+  font-weight: 500;
+  color: var(--global-theme-color);
+  margin-bottom: 0.55rem;
+}
+
+.bio-affil-focus {
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: var(--global-text-color-light);
+  margin: 0 0 0.55rem 0;
+  flex-grow: 1;
+}
+
+.bio-affil-mentors {
+  font-size: 0.78rem;
+  line-height: 1.48;
+  color: var(--global-text-color-light);
+  padding-top: 0.5rem;
+  border-top: 1px dashed var(--bio-border);
+
+  strong {
+    font-weight: 600;
+    color: var(--global-text-color);
+  }
+}
+
+/* ---------------- Honors Strip ---------------- */
+
+.bio-honors-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+.bio-honor-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  padding: 0.9rem 1rem;
+  border-radius: 12px;
+  background-color: var(--bio-surface-elevated);
+  border: 1px solid var(--bio-border);
+  box-shadow: var(--bio-shadow-sm);
+
+  i {
+    color: var(--global-theme-color);
+    font-size: 0.95rem;
+    margin-top: 0.18rem;
+    flex-shrink: 0;
+  }
+}
+
+.bio-honor-title {
+  font-size: 0.86rem;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--global-text-color);
+}
+
+.bio-honor-meta {
+  font-size: 0.75rem;
+  color: var(--global-text-color-light);
+  margin-top: 0.2rem;
+  line-height: 1.35;
+}
+
+/* ---------------- News & Publications Polish ---------------- */
+
+.bio-news-box {
+  padding: 0.9rem 1.15rem;
+  border-radius: 14px;
+  background-color: var(--bio-surface);
+  border: 1px solid var(--bio-border);
+
+  .news {
+    table {
+      margin-bottom: 0;
+
+      tr:last-child td,
+      tr:last-child th {
+        padding-bottom: 0;
+      }
+
+      th {
+        font-size: 0.84rem;
+        font-weight: 600;
+        color: var(--global-theme-color);
+        white-space: nowrap;
+        width: auto !important;
+        padding-right: 1.25rem;
+      }
+
+      td {
+        font-size: 0.92rem;
+        line-height: 1.55;
+      }
+    }
+  }
+}
+
+.bio-publications {
+  .publications {
+    margin-top: 0.35rem;
+
+    ol.bibliography li {
+      padding: 1rem 1.1rem;
+      margin-bottom: 0.9rem;
+      border-radius: 14px;
+      background-color: var(--bio-surface-elevated);
+      border: 1px solid var(--bio-border);
+      box-shadow: var(--bio-shadow-sm);
+      transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+
+      &:hover {
+        border-color: var(--bio-border-hover);
+        transform: translateY(-2px);
+        box-shadow: var(--bio-shadow-md);
+      }
+
+      .title {
+        font-family: "Roboto Slab", Georgia, serif;
+        font-size: 1rem;
+        font-weight: 600;
+      }
+    }
+  }
+}
+
+/* ---------------- Responsive ---------------- */
+
+@media (max-width: 900px) {
+  .bio-research-grid,
+  .bio-affiliations-grid,
+  .bio-honors-list {
+    grid-template-columns: 1fr;
+  }
+
+  .bio-metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767px) {
+  .bio-hero {
+    grid-template-columns: 1fr;
+    padding: 1.4rem;
+    gap: 1.5rem;
+  }
+
+  .bio-portrait-col {
+    order: -1;
+    max-width: 240px;
+    margin: 0 auto;
+    width: 100%;
+  }
+
+  .bio-name {
+    font-size: 1.9rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bio-page,
+  .bio-status-dot {
+    animation: none;
+  }
+
+  .bio-btn,
+  .bio-portrait-card,
+  .bio-metric-card,
+  .bio-research-card,
+  .bio-affiliation-card,
+  .bio-publications .publications ol.bibliography li {
+    transition: none;
+  }
+}
