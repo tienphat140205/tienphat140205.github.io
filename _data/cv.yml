@@ -5,8 +5,6 @@
       value: Tien-Phat Nguyen
     - name: Position
       value: Research Resident, Qualcomm AI Research
-    - name: Location
-      value: Hanoi, Vietnam
     - name: Email
       value: tien.phat140205@gmail.com
     - name: Languages
@@ -22,13 +20,11 @@
   contents:
     - title: B.S. in Data Science and Artificial Intelligence
       institution: Hanoi University of Science and Technology (HUST)
-      location: Hanoi, Vietnam
-      year: Sep 2023 – Present (Expected 2027)
+      year: Sep 2023 – Present
       description:
-        - "GPA: 3.86 / 4.00"
+        - "GPA: 3.86 / 4.00 (Expected graduation: 2027)"
     - title: Specialized Mathematics Honors Class
       institution: High School for Gifted Students, Hanoi National University of Education
-      location: Hanoi, Vietnam
       year: Aug 2020 – Aug 2023
 
 - title: Research Experience
@@ -36,14 +32,12 @@
   contents:
     - title: Research Resident
       institution: Qualcomm AI Research
-      location: Hanoi, Vietnam
       year: Sep 2026 – Present
       description:
         - 'Mentors: <a href="https://datquocnguyen.github.io/">Dr. Dat Quoc Nguyen</a> (Principal Researcher) and <a href="https://scholar.google.com/citations?user=AzzJssIAAAAJ">Dr. Ngoc-Quan Pham</a> (Researcher)'
         - "Research Focus: Self-Evolving Systems, Agent Skill Optimization, and Continual Memory"
     - title: Research Collaborator
-      institution: Texas A&M University
-      location: Remote
+      institution: Texas A&M University (Remote)
       year: Oct 2025 – Present
       description:
         - 'Advisor: <a href="https://khainb.com/">Asst. Prof. Khai Nguyen</a>, Department of Statistics, Texas A&amp;M University'
@@ -51,7 +45,6 @@
         - "Authored a first-author preprint on Wasserstein Joint-Embedding Predictive Architecture (<em>W-JEPA</em>)"
     - title: Undergraduate Research Student
       institution: The International Research Center for Artificial Intelligence (BK.AI), HUST
-      location: Hanoi, Vietnam
       year: Aug 2024 – Present
       description:
         - 'Advisors: <a href="https://users.soict.hust.edu.vn/linhnv/">Dr. Ngo Van Linh</a> (HUST), <a href="https://scholar.google.com/citations?user=gysdMxwAAAAJ">Dr. Trung Le</a> (Monash), <a href="https://ix.cs.uoregon.edu/~thien/">Assoc. Prof. Thien Huu Nguyen</a> (Univ. of Oregon), and <a href="https://duyhominhnguyen.github.io">Dr. Duy Minh Ho Nguyen</a> (Stanford/DFKI)'

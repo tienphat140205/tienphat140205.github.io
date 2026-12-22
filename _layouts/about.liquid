@@ -1,18 +1,11 @@
 ---
 layout: default
 ---
-<div class="post bio-page">
+<div class="post">
   <article>
-    <!-- Hero Section -->
-    <section class="bio-hero">
-      <div class="bio-hero-content">
-        {% if page.hero_badge %}
-          <div class="bio-status-pill">
-            <span class="bio-status-dot" aria-hidden="true"></span>
-            <span>{{ page.hero_badge }}</span>
-          </div>
-        {% endif %}
-
+    <!-- Header & Intro -->
+    <section class="bio-header">
+      <div class="bio-header-text">
         <h1 class="bio-name">
           {% if site.title == 'blank' %}
             <span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }}
@@ -23,173 +16,85 @@ layout: default
         </h1>
 
         {% if page.subtitle %}
-          <p class="bio-subtitle">{{ page.subtitle }}</p>
+          <p class="bio-role">{{ page.subtitle }}</p>
         {% endif %}
 
-        <div class="bio-narrative">
+        <div class="bio-prose">
           {{ content }}
         </div>
 
-        <div class="bio-actions">
+        <div class="bio-links">
           {% if page.cv_pdf %}
             <a
               href="{% if page.cv_pdf contains '://' %}{{ page.cv_pdf }}{% else %}{{ page.cv_pdf | prepend: 'assets/pdf/' | relative_url }}{% endif %}"
               target="_blank"
               rel="noopener noreferrer"
-              class="bio-btn bio-btn-primary"
+              class="bio-link-chip bio-link-chip-accent"
             >
-              <i class="fa-solid fa-file-pdf"></i>
+              <i class="fa-solid fa-file-pdf" aria-hidden="true"></i>
               <span>CV (PDF)</span>
             </a>
-          {% else %}
-            <a href="{{ '/cv/' | relative_url }}" class="bio-btn bio-btn-primary">
-              <i class="fa-solid fa-file-lines"></i>
-              <span>Curriculum Vitae</span>
-            </a>
           {% endif %}
-          <a href="{{ '/publications/' | relative_url }}" class="bio-btn bio-btn-secondary">
-            <i class="fa-solid fa-book-open"></i>
+          <a href="{{ '/publications/' | relative_url }}" class="bio-link-chip">
+            <i class="fa-solid fa-book-open" aria-hidden="true"></i>
             <span>Publications</span>
           </a>
-          {% if site.data.socials.email %}
-            <a href="mailto:{{ site.data.socials.email | encode_email }}" class="bio-btn bio-btn-secondary">
-              <i class="fa-solid fa-envelope"></i>
-              <span>Email</span>
-            </a>
-          {% endif %}
           {% if site.data.socials.github_username %}
             <a
               href="https://github.com/{{ site.data.socials.github_username }}"
               target="_blank"
               rel="noopener noreferrer"
-              class="bio-btn bio-btn-secondary"
+              class="bio-link-chip"
             >
-              <i class="fa-brands fa-github"></i>
+              <i class="fa-brands fa-github" aria-hidden="true"></i>
               <span>GitHub</span>
+            </a>
+          {% endif %}
+          {% if site.data.socials.email %}
+            <a href="mailto:{{ site.data.socials.email | encode_email }}" class="bio-link-chip">
+              <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+              <span>Email</span>
             </a>
           {% endif %}
         </div>
       </div>
 
       {% if page.profile %}
-        <div class="bio-portrait-col">
-          <div class="bio-portrait-card">
-            {% if page.profile.image %}
-              {% assign profile_image_path = page.profile.image | prepend: 'assets/img/' %}
-              {%
-                include figure.liquid
-                loading="eager"
-                path=profile_image_path
-                sizes="260px"
-                class="img-fluid"
-                alt=site.title
-                cache_bust=true
-              %}
-            {% endif %}
+        <div class="bio-portrait">
+          {% if page.profile.image %}
+            {% assign profile_image_path = page.profile.image | prepend: 'assets/img/' %}
+            {%
+              include figure.liquid
+              loading="eager"
+              path=profile_image_path
+              sizes="220px"
+              class="img-fluid"
+              alt=site.title
+              cache_bust=true
+            %}
+          {% endif %}
 
-            {% if page.profile_meta %}
-              <ul class="bio-portrait-meta">
-                {% for item in page.profile_meta %}
-                  <li>
-                    <i class="{{ item.icon }}" aria-hidden="true"></i>
-                    <span>{{ item.text }}</span>
-                  </li>
-                {% endfor %}
-              </ul>
-            {% elsif page.profile.more_info %}
-              <div class="more-info">{{ page.profile.more_info }}</div>
-            {% endif %}
-          </div>
+          {% if page.profile_caption %}
+            <div class="bio-portrait-caption">
+              {% for line in page.profile_caption %}
+                <div>{{ line }}</div>
+              {% endfor %}
+            </div>
+          {% endif %}
         </div>
       {% endif %}
     </section>
 
-    <!-- At-a-Glance Highlights -->
-    {% if page.metrics %}
-      <section class="bio-metrics" aria-label="Highlights">
-        {% for metric in page.metrics %}
-          <div class="bio-metric-card">
-            <div class="bio-metric-value">{{ metric.value }}</div>
-            <div class="bio-metric-label">{{ metric.label }}</div>
-            {% if metric.sub %}
-              <div class="bio-metric-sub">{{ metric.sub }}</div>
-            {% endif %}
-          </div>
-        {% endfor %}
-      </section>
-    {% endif %}
-
-    <!-- Research Focus -->
-    {% if page.research_pillars %}
+    <!-- Research Interests -->
+    {% if page.research_interests %}
       <section class="bio-section">
-        <div class="bio-section-header">
-          <h2>
-            <i class="fa-solid fa-compass" aria-hidden="true"></i>
-            <span>Research Focus</span>
-          </h2>
+        <div class="bio-section-head">
+          <h2>Research Interests</h2>
         </div>
-        <div class="bio-research-grid">
-          {% for pillar in page.research_pillars %}
-            <div class="bio-research-card">
-              <div class="bio-research-icon" aria-hidden="true">
-                <i class="{{ pillar.icon }}"></i>
-              </div>
-              <h3 class="bio-research-title">{{ pillar.title }}</h3>
-              <p class="bio-research-desc">{{ pillar.description }}</p>
-              {% if pillar.tags %}
-                <div class="bio-tags">
-                  {% for tag in pillar.tags %}
-                    <span class="bio-tag">{{ tag }}</span>
-                  {% endfor %}
-                </div>
-              {% endif %}
-            </div>
-          {% endfor %}
-        </div>
-      </section>
-    {% endif %}
-
-    <!-- Current Affiliations -->
-    {% if page.affiliations %}
-      <section class="bio-section">
-        <div class="bio-section-header">
-          <h2>
-            <i class="fa-solid fa-flask" aria-hidden="true"></i>
-            <span>Research Experience</span>
-          </h2>
-          <a href="{{ '/cv/' | relative_url }}" class="bio-section-link">
-            <span>Full CV</span>
-            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
-          </a>
-        </div>
-        <div class="bio-affiliations-grid">
-          {% for affil in page.affiliations %}
-            <div class="bio-affiliation-card">
-              <div class="bio-affil-top">
-                <span class="bio-affil-period">{{ affil.period }}</span>
-              </div>
-              <h3 class="bio-affil-org">
-                {% if affil.url %}
-                  <a href="{{ affil.url }}" target="_blank" rel="noopener noreferrer">{{ affil.org }}</a>
-                {% else %}
-                  {{ affil.org }}
-                {% endif %}
-              </h3>
-              <div class="bio-affil-role">{{ affil.role }}</div>
-              <p class="bio-affil-focus">{{ affil.focus }}</p>
-              {% if affil.mentors %}
-                <div class="bio-affil-mentors">
-                  <strong>{{ affil.mentor_label | default: "Advisors" }}:</strong>
-                  {% for mentor in affil.mentors %}
-                    {%- if mentor.url -%}
-                      <a href="{{ mentor.url }}" target="_blank" rel="noopener noreferrer">{{ mentor.name }}</a>
-                    {%- else -%}
-                      {{ mentor.name }}
-                    {%- endif -%}
-                    {%- unless forloop.last -%}, {% endunless -%}
-                  {% endfor %}
-                </div>
-              {% endif %}
+        <div class="bio-research-list">
+          {% for item in page.research_interests %}
+            <div class="bio-research-item">
+              <p><span class="bio-research-label">{{ item.title }}.</span> {{ item.description }}</p>
             </div>
           {% endfor %}
         </div>
@@ -198,70 +103,53 @@ layout: default
 
     <!-- News -->
     {% if page.news and site.announcements and site.announcements.enabled %}
-      <section class="bio-section">
-        <div class="bio-section-header">
-          <h2>
-            <i class="fa-solid fa-microchip" aria-hidden="true"></i>
-            <a href="{{ '/news/' | relative_url }}">News</a>
-          </h2>
+      <section class="bio-section bio-clean-news">
+        <div class="bio-section-head">
+          <h2><a href="{{ '/news/' | relative_url }}">News</a></h2>
         </div>
-        <div class="bio-news-box">
-          {% include news.liquid limit=true %}
-        </div>
+        {% include news.liquid limit=true %}
       </section>
     {% endif %}
 
-    <!-- Selected Papers -->
+    <!-- Selected Publications -->
     {% if page.selected_papers %}
-      <section class="bio-section bio-publications">
-        <div class="bio-section-header">
-          <h2>
-            <i class="fa-solid fa-book-open" aria-hidden="true"></i>
-            <a href="{{ '/publications/' | relative_url }}">Selected Publications</a>
-          </h2>
-          <a href="{{ '/publications/' | relative_url }}" class="bio-section-link">
-            <span>All publications</span>
-            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
-          </a>
+      <section class="bio-section bio-pubs">
+        <div class="bio-section-head">
+          <h2><a href="{{ '/publications/' | relative_url }}">Selected Publications</a></h2>
+          <a href="{{ '/publications/' | relative_url }}" class="bio-more-link">All publications &rarr;</a>
         </div>
         {% include selected_papers.liquid %}
       </section>
     {% endif %}
 
-    <!-- Selected Honors -->
+    <!-- Honors -->
     {% if page.honors %}
       <section class="bio-section">
-        <div class="bio-section-header">
-          <h2>
-            <i class="fa-solid fa-award" aria-hidden="true"></i>
-            <span>Selected Honors</span>
-          </h2>
-          <a href="{{ '/cv/#Honors and Awards' | relative_url }}" class="bio-section-link">
-            <span>All awards</span>
-            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
-          </a>
+        <div class="bio-section-head">
+          <h2>Honors &amp; Awards</h2>
+          <a href="{{ '/cv/' | relative_url }}" class="bio-more-link">Full CV &rarr;</a>
         </div>
-        <div class="bio-honors-list">
-          {% for honor in page.honors %}
-            <div class="bio-honor-item">
-              <i class="fa-solid fa-trophy" aria-hidden="true"></i>
-              <div>
-                <div class="bio-honor-title">{{ honor.title }}</div>
-                <div class="bio-honor-meta">{{ honor.org }} · {{ honor.year }}</div>
-              </div>
-            </div>
-          {% endfor %}
-        </div>
+        <table class="bio-timeline-table">
+          <tbody>
+            {% for honor in page.honors %}
+              <tr>
+                <th scope="row">{{ honor.year }}</th>
+                <td>
+                  <strong>{{ honor.title }}</strong>
+                  <span class="bio-muted-inline"> · {{ honor.org }}</span>
+                </td>
+              </tr>
+            {% endfor %}
+          </tbody>
+        </table>
       </section>
     {% endif %}
 
     <!-- Latest posts -->
     {% if site.latest_posts and site.latest_posts.enabled %}
       <section class="bio-section">
-        <div class="bio-section-header">
-          <h2>
-            <a href="{{ '/blog/' | relative_url }}">Latest Posts</a>
-          </h2>
+        <div class="bio-section-head">
+          <h2><a href="{{ '/blog/' | relative_url }}">Latest Posts</a></h2>
         </div>
         {% include latest_posts.liquid %}
       </section>
