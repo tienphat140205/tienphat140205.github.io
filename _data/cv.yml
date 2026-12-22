@@ -3,73 +3,103 @@
   contents:
     - name: Full Name
       value: Tien-Phat Nguyen
+    - name: Position
+      value: Research Resident, Qualcomm AI Research
     - name: Location
       value: Hanoi, Vietnam
     - name: Email
       value: tien.phat140205@gmail.com
     - name: Languages
-      value: Vietnamese (native), English (IELTS 6.5)
+      value: Vietnamese (native), English (IELTS Academic 7.0)
+
+- title: Overview
+  type: list
+  contents:
+    - "I am a Research Resident at Qualcomm AI Research. My research focuses on developing machine learning methods for reasoning, safety, and representation learning. My primary research interests include AI safety and human alignment, reinforcement learning for reasoning, and world models. I am also eager to explore related research directions."
 
 - title: Education
   type: time_table
   contents:
-    - title: B.Sc. in Data Science and AI
-      institution: Hanoi University of Science and Technology
-      year: Sep 2023 – Present
+    - title: B.S. in Data Science and Artificial Intelligence
+      institution: Hanoi University of Science and Technology (HUST)
+      location: Hanoi, Vietnam
+      year: Sep 2023 – Present (Expected 2027)
       description:
-        - "GPA: 3.86"
-    - title: Mathematics Honors Class
+        - "GPA: 3.86 / 4.00"
+    - title: Specialized Mathematics Honors Class
       institution: High School for Gifted Students, Hanoi National University of Education
+      location: Hanoi, Vietnam
       year: Aug 2020 – Aug 2023
 
 - title: Research Experience
   type: time_table
   contents:
     - title: Research Resident
-      institution: Qualcomm AI Research · Hanoi, Vietnam
+      institution: Qualcomm AI Research
+      location: Hanoi, Vietnam
       year: Sep 2026 – Present
       description:
-        - "Research topic: Self-Evolving Agents"
-        - "Mentors: Dr. Dat Quoc Nguyen and Ngoc Quan Pham"
-    - title: Research Student
-      institution: The International Research Center for Artificial Intelligence (BK.AI) · Hanoi, Vietnam
-      year: Aug 2024 – Present
-      description:
-        - "Research topics: Low-resource NLP, machine learning, and deep learning theory"
-        - "Supervisors: Dr. Ngo Van Linh and Dr. Trung Le"
-    - title: Independent Research Collaborator
-      institution: Optimal Transport Research · Remote
+        - 'Mentors: <a href="https://datquocnguyen.github.io/">Dr. Dat Quoc Nguyen</a> (Principal Researcher) and <a href="https://scholar.google.com/citations?user=AzzJssIAAAAJ">Dr. Ngoc-Quan Pham</a> (Researcher)'
+        - "Research Focus: Self-Evolving Systems, Agent Skill Optimization, and Continual Memory"
+    - title: Research Collaborator
+      institution: Texas A&M University
+      location: Remote
       year: Oct 2025 – Present
       description:
-        - "Research topics: Optimal transport and sliced optimal transport"
-        - "Collaborator: Asst. Prof. Khai Nguyen"
+        - 'Advisor: <a href="https://khainb.com/">Asst. Prof. Khai Nguyen</a>, Department of Statistics, Texas A&amp;M University'
+        - "Research Focus: Optimal Transport, Sliced Optimal Transport, and World Models"
+        - "Authored a first-author preprint on Wasserstein Joint-Embedding Predictive Architecture (<em>W-JEPA</em>)"
+    - title: Undergraduate Research Student
+      institution: The International Research Center for Artificial Intelligence (BK.AI), HUST
+      location: Hanoi, Vietnam
+      year: Aug 2024 – Present
+      description:
+        - 'Advisors: <a href="https://users.soict.hust.edu.vn/linhnv/">Dr. Ngo Van Linh</a> (HUST), <a href="https://scholar.google.com/citations?user=gysdMxwAAAAJ">Dr. Trung Le</a> (Monash), <a href="https://ix.cs.uoregon.edu/~thien/">Assoc. Prof. Thien Huu Nguyen</a> (Univ. of Oregon), and <a href="https://duyhominhnguyen.github.io">Dr. Duy Minh Ho Nguyen</a> (Stanford/DFKI)'
+        - "Research Focus: LLM Safety &amp; Preference Alignment, Reinforcement Learning, and NLP"
+        - "Authored 7 accepted conference papers, including at NeurIPS, ICML, ACL, and EMNLP"
 
-- title: Publications
+- title: Selected Publications
   type: list
   contents:
-    - "BSO: Safety Alignment Is Density Ratio Matching · NeurIPS 2026"
-    - "Selective Off-Policy Reference Tuning with Plan Guidance · NeurIPS 2026"
-    - "TokenRatio: Principled Token-Level Preference Optimization via Ratio Matching · ICML 2026"
-    - "GloCTM: Cross-Lingual Topic Modeling via a Global Context Space · AAAI 2026"
-    - "LLM-XTM: Enhancing Cross-Lingual Topic Models with Large Language Models · ACL 2026"
-    - "Don't Generate, Just Score: Enhancing Topic Coherence with Masked Semantic Alignment · Findings of EMNLP 2026"
-    - "A Framework for Cross-Lingual Topic Modeling using Global Context Spaces and Unified Decoding with Semantic Knowledge Distillation · Neurocomputing, 2026"
-    - "XTRA: Cross-Lingual Topic Modeling with Topic and Representation Alignments · Findings of EMNLP 2025"
-    - "Spectral Flattening Is All Muon Needs: How Orthogonalization Controls Learning Rate and Convergence · Under review"
+    - '<a href="https://arxiv.org/abs/2605.12339"><strong>BSO: Safety Alignment Is Density Ratio Matching</strong></a> · <em>NeurIPS 2026</em>'
+    - '<a href="https://arxiv.org/abs/2605.11505"><strong>Selective Off-Policy Reference Tuning with Plan Guidance</strong></a> · <em>NeurIPS 2026</em>'
+    - '<a href="https://arxiv.org/abs/2605.12288"><strong>TokenRatio: Principled Token-Level Preference Optimization via Ratio Matching</strong></a> · <em>ICML 2026</em>'
+    - '<a href="https://arxiv.org/abs/2605.03299"><strong>LLM-XTM: Enhancing Cross-Lingual Topic Models with Large Language Models</strong></a> · <em>ACL 2026</em>'
+    - '<a href="https://aclanthology.org/2026.findings-emnlp.226/"><strong>Don''t Generate, Just Score: Enhancing Topic Coherence with Masked Semantic Alignment</strong></a> · <em>Findings of EMNLP 2026</em>'
 
-- title: Awards
+- title: Preprints
+  type: list
+  contents:
+    - "<strong>W-JEPA: Wasserstein Joint-Embedding Predictive Architecture</strong> · <em>Preprint, 2026 (Manuscript available upon request)</em>"
+    - '<a href="https://arxiv.org/abs/2610.30351"><strong>Route-and-Generate: KL-Regularized Router Improvement for Reasoning Routing in LLMs</strong></a> · <em>Under Review, 2026</em>'
+
+- title: Honors and Awards
   type: time_table
   contents:
-    - year: 2023
+    - year: 2026 – 2027
       items:
-        - "Hanoi National University of Education Olympiad of Mathematics · Third Prize"
+        - "<strong>Vietnam Electricity (EVN) Merit Scholarship</strong> · Vietnam Electricity Group &amp; Hanoi University of Science and Technology (For top-performing STEM students)"
+    - year: 2025 – 2026
+      items:
+        - "<strong>Outstanding Student of the Academic Year</strong> · Hanoi University of Science and Technology (Top-tier honor for academic and research excellence)"
+        - "<strong>Steadfast Future National Merit Scholarship</strong> · Vietcombank &amp; Vietnam National Union of Students (Selective nationwide award for exemplary achievement)"
     - year: 2022
       items:
-        - "Hanoi National University of Education Olympiad of Mathematics · Third Prize"
+        - "<strong>Third Prize, HNUE Mathematics Olympiad</strong> · High School for Gifted Students, Hanoi National University of Education"
+
+- title: Standardized Tests
+  type: map
+  contents:
+    - name: GRE Quantitative
+      value: 170 / 170
+    - name: IELTS Academic
+      value: "7.0"
 
 - title: References
   type: list
   contents:
-    - "Dr. Ngo Van Linh · Hanoi University of Science and Technology"
-    - "Dr. Trung Le · Monash University"
-    - "Asst. Prof. Khai Nguyen · Texas A&M University"
+    - '<a href="https://ix.cs.uoregon.edu/~thien/"><strong>Assoc. Prof. Thien Huu Nguyen</strong></a> · Associate Professor, Dept. of Computer Science, University of Oregon'
+    - '<a href="https://scholar.google.com/citations?user=gysdMxwAAAAJ"><strong>Dr. Trung Le</strong></a> · Senior Lecturer, Dept. of Data Science and AI, Monash University'
+    - '<a href="https://khainb.com/"><strong>Asst. Prof. Khai Nguyen</strong></a> · Assistant Professor, Dept. of Statistics, Texas A&amp;M University'
+    - '<a href="https://users.soict.hust.edu.vn/linhnv/"><strong>Dr. Ngo Van Linh</strong></a> · Lecturer, School of Information &amp; Comm. Tech., Hanoi University of Science and Technology'
+    - '<a href="https://duyhominhnguyen.github.io"><strong>Dr. Duy Minh Ho Nguyen</strong></a> · Postdoctoral Fellow, Stanford University &amp; DFKI'

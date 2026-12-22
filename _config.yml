@@ -8,7 +8,7 @@ middle_name:
 last_name: Nguyen
 contact_note: >
 description: >
-  Tien-Phat Nguyen is an undergraduate researcher in Data Science and AI at Hanoi University of Science and Technology.
+  Tien-Phat Nguyen is a Research Resident at Qualcomm AI Research and an undergraduate researcher in Data Science and AI at Hanoi University of Science and Technology.
 footer_text: >
   Built with <a href="https://github.com/alshedivat/al-folio">al-folio</a> and Jekyll.
 keywords: jekyll, jekyll-theme, academic-website, portfolio-website # add your own keywords or leave empty
@@ -202,6 +202,7 @@ exclude:
   - README.md
   - readme_preview/
   - vendor
+  - cv/
   - my_cv.tex
   - tienphatsinhnhathsv2.jpg
   - portrait.jpg
