@@ -43,4 +43,4 @@ I am a **Research Resident at Qualcomm AI Research** and an undergraduate studen
 
 At **Qualcomm AI Research**, I work with [Dr. Dat Quoc Nguyen](https://datquocnguyen.github.io/) and [Dr. Ngoc-Quan Pham](https://scholar.google.com/citations?user=AzzJssIAAAAJ) on self-evolving systems, agent skill optimization, and continual memory. I am also an undergraduate researcher at [BK.AI](https://bkai.ai/), advised by [Dr. Ngo Van Linh](https://users.soict.hust.edu.vn/linhnv/), [Dr. Trung Le](https://scholar.google.com/citations?user=gysdMxwAAAAJ), [Assoc. Prof. Thien Huu Nguyen](https://ix.cs.uoregon.edu/~thien/), and [Dr. Duy Minh Ho Nguyen](https://duyhominhnguyen.github.io), and collaborate with [Asst. Prof. Khai Nguyen](https://khainb.com/) at Texas A&M University on optimal transport and world models.
 
-My first- and co-first-author work has been accepted at **NeurIPS, ICML, ACL, and EMNLP**.
+My first- and co-first-author work has been accepted at **NeurIPS, ICML, ACL, AAAI, and EMNLP**.
